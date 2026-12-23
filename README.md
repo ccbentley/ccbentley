@@ -18,7 +18,3 @@ tools       Git / GitHub
 | itch.io | [ccbentley.itch.io](https://ccbentley.itch.io) |
 | Steam | [Developer page](https://store.steampowered.com/developer/ccbentley) |
 | GitHub | [Repositories](https://github.com/ccbentley?tab=repositories) |
-
-### ~/activity
-
-[![GitHub contribution calendar](https://ghchart.rshah.org/808080/ccbentley)](https://github.com/ccbentley)
